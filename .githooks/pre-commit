@@ -1,0 +1,7 @@
+#!/bin/sh
+echo "Running Namma Yatri quality checks..."
+git diff --cached --check || {
+    echo "Commit blocked: fix whitespace errors."
+    exit 1
+}
+echo "Quality check passed."
