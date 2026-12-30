@@ -43,3 +43,4 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
 });
+// Main entry component for the Namma Yatri mobile application.
