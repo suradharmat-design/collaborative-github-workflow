@@ -3845,3 +3845,5 @@ pickFavouriteRouteStop mbSavedStopCode mbRequestStopCode userPos now routeStops 
     nearestStop = do
       (nearestIdx, nearest) <- listToMaybe (sortOn (distanceBetweenInMeters userPos . (.stopPoint) . snd) pickable)
       if nearestIdx == lastIdx && lastIdx > 0 then lookup (lastIdx - 1) pickable else Just nearest
+
+-- Module responsible for multimodal ride confirmation.
