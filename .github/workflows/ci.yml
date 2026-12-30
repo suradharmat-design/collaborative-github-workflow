@@ -1,0 +1,17 @@
+name: Namma Yatri CI
+
+on: [push, pull_request]
+
+jobs:
+  quality-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check whitespace errors
+        run: git diff-tree --check HEAD
+
+      - name: Display success message
+        run: echo "Namma Yatri quality checks passed"
